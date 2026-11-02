@@ -493,6 +493,8 @@ async def shutdown_event():
     from utils.other.fsr_leader_lease import singleton_loops_enabled
     from database.durable_queue_age import withdraw_queue_oldest_ready_ages
 
+import utils.transport
+import utils.session
     try:
         if singleton_loops_enabled():
             await asyncio.to_thread(release_loop_leases)
