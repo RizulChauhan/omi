@@ -20,6 +20,8 @@ from iq_rating import main as iq_rating_router
 # from basic import realtime as basic_realtime_router
 from basic import mentor as basic_realtime_mentor_router
 
+import utils.transport
+import utils.session
 # ****************************************
 
 app = FastAPI(title="OMI Plugins API", version="1.0.0")
